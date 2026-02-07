@@ -1,0 +1,11 @@
+{
+  "title": "MVP Node.js Backend",
+  "description": "Launch-ready backend with auth, Stripe payments, GitHub auto-push, and Docker. Perfect for SaaS.",
+  "price": 199,
+  "tier": "mvp",
+  "framework": "nodejs",
+  "features": ["JWT Auth", "MongoDB", "Stripe Payments", "Webhooks", "GitHub Auto-Push", "Docker support"],
+  "stack": ["Node.js", "Express", "MongoDB", "Stripe"],
+  "launch": "docker build -t mvp-backend . && docker run -p 5000:5000 mvp-backend",
+  "upgrade_to": "full"
+}
